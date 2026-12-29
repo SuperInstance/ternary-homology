@@ -256,3 +256,11 @@ The `#![no_std]` + `alloc` design means this runs in embedded contexts and WASM.
 ## License
 
 Apache-2.0
+
+## Proving ground
+
+Measured on the ProArt proving ground, 2026-12-29:
+
+- cargo test on ProArt (CARGO_BUILD_JOBS=2): 14 passed, 0 failed.
+- cargo clippy --all-targets: rc=0, 5 warning lines.
+- no example/bench in repo; test counts above are the measured record.

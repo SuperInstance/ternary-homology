@@ -5,4 +5,9 @@ version = "0.1.0"
 edition = "2021"
 description = "Simplicial homology in ternary space — chain complexes, boundary operators, Betti numbers over Z₃"
 license = "MIT"
+homepage = "https://github.com/SuperInstance/ternary-homology"
+documentation = "https://docs.rs/ternary-homology"
+readme = "README.md"
+keywords = ["ternary", "homology", "mathematics", "rust"]
+categories = ["mathematics", "science"]
 [dependencies]
